@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>puma560_final_exam</name>
+  <version>1.0.0</version>
+  <description>Simulación, control y análisis del PUMA 560 de 6 GDL.</description>
+
+  <maintainer email="153632015+marks-jhojan@users.noreply.github.com">Cristian Lara y Jhojan Jiménez</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

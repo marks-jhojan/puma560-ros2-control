@@ -1,0 +1,16 @@
+metrica,valor
+experimento,3
+muestras,1201
+rmse_articular_total_rad,0.0007469882459582394
+error_articular_maximo_rad,0.004619497301225586
+rmse_cartesiano_m,0.00013071502923017278
+error_cartesiano_maximo_m,0.001008000433195675
+torque_maximo_absoluto_nm,33.225118737075746
+articulacion_mayor_torque,2
+condicion_maxima_jacobiano,20.05143557319275
+menor_sigma_min_jacobiano,0.09444458464393274
+instante_peor_condicionamiento_s,11.409999999999801
+tiempo_recuperacion_s,nan
+incremento_error_articular_vs_nominal_rad,nan
+incremento_error_cartesiano_vs_nominal_m,nan
+fallos_cinematica_inversa,0

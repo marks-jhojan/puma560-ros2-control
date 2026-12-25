@@ -1,0 +1,31 @@
+/**:
+  ros__parameters:
+    # Simulación obligatoria
+    simulation_frequency: 100.0
+    integration_step: 0.01
+    experiment_duration: 12.0
+    experiment_id: 1
+
+    # Control por torque computado: ganancias iniciales obligatorias
+    kp: [80.0, 80.0, 70.0, 45.0, 35.0, 25.0]
+    kd: [18.0, 18.0, 16.0, 10.0, 8.0, 6.0]
+    torque_limits: [100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+
+    # Experimentos
+    joint_motion_duration: 10.0
+    circle_radius: 0.05
+    disturbance_enabled: false
+    disturbance_torque: [0.0, 15.0, -10.0, 0.0, 5.0, 0.0]
+    disturbance_start: 5.0
+    disturbance_end: 6.0
+
+    # Recuperación y Jacobiano
+    recovery_threshold: 0.05
+    recovery_hold_time: 0.5
+    jacobian_epsilon: 1.0e-8
+    condition_number_cap: 1.0e12
+
+    # Estado y resultados
+    state_publish_frequency: 10.0
+    results_directory: "~/puma560_exam_ws/resultados"
+    show_summary_window: true

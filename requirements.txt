@@ -1,0 +1,6 @@
+# Versiones compatibles con Ubuntu 20.04 y Python 3.8
+numpy==1.23.5
+scipy==1.10.1
+matplotlib==3.5.3
+spatialmath-python==1.0.5
+roboticstoolbox-python==1.0.3
